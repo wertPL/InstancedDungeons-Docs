@@ -64,6 +64,7 @@ PRO_NAV = [
         ("Loot and Rewards", "pro/loot-and-rewards.md"),
         ("Sounds", "pro/sounds.md"),
         ("Event Commands", "pro/event-commands.md"),
+        ("PlaceholderAPI", "pro/placeholders.md"),
     ]),
     ("Item ID Reference", [
         ("Potions and Arrows", "pro/item-ids/potions-and-arrows.md"),
@@ -183,6 +184,7 @@ Create a void or flat template world via `/dg gui` (**Template Worlds**) or comm
 | [Loot, Keys &amp; Enchanted Gear](loot-and-rewards.md) | Distribute stage keys across multiple chests, preserve enchantments on vanilla gear in costs/loot/rewards, and customize reward delivery (`GROUND` / `INVENTORY`) and recipients. |
 | [Multi-Floor Towers](towers.md) | Chain unlimited dungeon floors (`FIRST -> MIDDLE -> ... -> LAST`) into a continuous run. |
 | [Dungeon Sounds &amp; Event Commands](sounds.md) | Customize per-dungeon sound profiles in `sounds.yml` and automate console/player actions in `commands.yml`. |
+| [PlaceholderAPI](placeholders.md) | Display live run status, party info, cooldowns (`HH:MM:SS` or seconds), and server dungeon availability in scoreboards, TAB, holograms, and menus. |
 """
 
 FREE_HELP_MD = """# Help Center

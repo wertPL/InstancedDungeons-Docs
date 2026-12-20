@@ -86,6 +86,8 @@ INFESTED
 OOZING
 WEAVING
 WIND_CHARGED
+FREEZING
+LONG_FREEZING
 ```
 
 Special potion and arrow drops follow their vanilla stack limits. Potions, splash potions, and lingering potions are split into one-item stacks, while tipped arrows can stack normally up to their item stack limit.

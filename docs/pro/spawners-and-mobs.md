@@ -198,6 +198,7 @@ Equipment is applied only to vanilla mobs that can normally wear or hold equipme
 - `ZOMBIE_VILLAGER`
 - `HUSK`
 - `DROWNED`
+- `FROSTBITE`
 - `SKELETON`
 - `STRAY`
 - `WITHER_SKELETON`
@@ -227,7 +228,7 @@ main-hand:
     UNBREAKING: 3
 ```
 
-This works for armor, tools, weapons, shields, and enchanted books.
+This works for armor, tools, weapons (including `ICE_BALL` / `ICEBALL` on supported versions), shields, and enchanted books.
 
 ## Boss Stage Requirement
 

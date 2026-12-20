@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlaceholderAPI | InstancedDungeons (PRO)</title>
+  <link rel="icon" href="../../assets/header-logo.png">
+  <link rel="stylesheet" href="../../assets/style.css?v=3">
+</head>
+<body data-edition="pro" data-root="../../">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">&#9776;</button>
+        <a class="brand" href="../index.html">
+          <img src="../../assets/header-logo.png" alt="InstancedDungeons">
+          <span>InstancedDungeons</span>
+        </a>
+        <nav class="edition-switch" data-active="pro" aria-label="Documentation edition">
+          <span class="edition-icon" aria-hidden="true">&#9876;</span>
+          <span class="edition-track">
+            <span class="edition-thumb" aria-hidden="true"></span>
+            <a class="edition-link" data-edition-target="free" href="../../index.html">Free</a>
+            <a class="edition-link is-active" data-edition-target="pro" href="index.html">Pro</a>
+          </span>
+        </nav>
+      </div>
+
+      <nav class="top-nav" aria-label="Main sections">
+        <span class="top-nav-thumb" aria-hidden="true"></span>
+        <a class="top-nav-link" href="../index.html">Start</a><a class="top-nav-link" href="../configuration/index.html">Configuration</a><a class="top-nav-link is-active" href="../spawners-and-mobs/index.html">Systems</a><a class="top-nav-link" href="../item-ids/potions-and-arrows/index.html">Item ID Reference</a><a class="top-nav-link" href="../help/index.html">Help</a>
+      </nav>
+
+      <div class="header-right">
+        <button type="button" class="search-trigger" id="search-open" aria-label="Search documentation">
+          <span>Search docs...</span>
+          <span class="search-kbd">Ctrl K</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" title="Toggle dark/light theme" aria-label="Toggle theme">&#9728;</button>
+        <div class="ext-links">
+          <a class="ext-pill" href="https://builtbybit.com/resources/instanceddungeons-pro.112271/" target="_blank" rel="noopener">BuiltByBit</a><a class="ext-pill" href="https://discord.com/invite/sD4HvQh8P4" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout-shell">
+    <aside class="sidebar-left" id="sidebar-left" aria-label="Sidebar navigation">
+      <div class="nav-group"><div class="nav-group-title">Start</div><ul class="nav-list"><li class="nav-item"><a href="../index.html">Overview</a></li><li class="nav-item"><a href="../getting-started/index.html">Getting Started</a></li><li class="nav-item"><a href="../updating/index.html">Updating</a></li><li class="nav-item"><a href="../examples/index.html">Examples</a></li><li class="nav-item"><a href="../commands/index.html">Commands</a></li><li class="nav-item"><a href="../permissions/index.html">Permissions</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Configuration</div><ul class="nav-list"><li class="nav-item"><a href="../configuration/index.html">Dungeon Config</a></li><li class="nav-item"><a href="../objectives/index.html">Objectives</a></li><li class="nav-item"><a href="../towers/index.html">Towers</a></li><li class="nav-item"><a href="../complete-reference/index.html">Complete Reference</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Systems</div><ul class="nav-list"><li class="nav-item"><a href="../spawners-and-mobs/index.html">Spawners and Mobs</a></li><li class="nav-item"><a href="../stages/index.html">Stages and Gates</a></li><li class="nav-item"><a href="../checkpoints/index.html">Checkpoints</a></li><li class="nav-item"><a href="../loot-and-rewards/index.html">Loot and Rewards</a></li><li class="nav-item"><a href="../sounds/index.html">Sounds</a></li><li class="nav-item"><a href="../event-commands/index.html">Event Commands</a></li><li class="nav-item"><a class="is-active" href="index.html">PlaceholderAPI</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Item ID Reference</div><ul class="nav-list"><li class="nav-item"><a href="../item-ids/potions-and-arrows/index.html">Potions and Arrows</a></li><li class="nav-item"><a href="../item-ids/enchanted-books/index.html">Enchanted Books</a></li><li class="nav-item"><a href="../item-ids/enchant-ids/index.html">Enchant IDs</a></li></ul></div><div class="nav-group"><div class="nav-group-title">Help</div><ul class="nav-list"><li class="nav-item"><a href="../help/index.html">Help Center</a></li><li class="nav-item"><a href="../ram-analysis/index.html">RAM Analysis</a></li><li class="nav-item"><a href="../troubleshooting/index.html">Troubleshooting</a></li></ul></div>
+    </aside>
+
+    <main class="doc-main">
+      <div class="breadcrumb">
+        <span class="edition-tag">PRO Edition</span>
+        <span class="sep">/</span>
+        <span>Systems</span>
+        <span class="sep">/</span>
+        <span>PlaceholderAPI</span>
+      </div>
+      <article class="doc-article">
+        <h1 id="placeholderapi">PlaceholderAPI</h1>
+<p>When <strong>PlaceholderAPI</strong> is installed, InstancedDungeons automatically registers the <code>instanceddungeons</code> expansion. No extra setup is required.</p>
+<p>All duration placeholders come in two formats:</p>
+<ul><li>Standard: <code>HH:MM:SS</code> (for example <code>00:05:12</code>, or <code>00:00:00</code> when inactive).</li><li>Raw seconds: append <code>_seconds</code> (for example <code>312</code>, or <code>0</code> when inactive).</li></ul>
+<h2 id="active-run"><a class="heading-anchor" href="#active-run" aria-label="Link to section">Active Run</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Placeholder</th><th>Output</th></tr></thead><tbody><tr><td><code>%instanceddungeons_in_dungeon%</code></td><td><code>true</code> or <code>false</code> (includes spectators).</td></tr><tr><td><code>%instanceddungeons_is_spectator%</code></td><td><code>true</code> or <code>false</code>.</td></tr><tr><td><code>%instanceddungeons_dungeon%</code></td><td>Current dungeon ID, or empty when outside a run.</td></tr><tr><td><code>%instanceddungeons_dungeon_display%</code></td><td>Current dungeon display name.</td></tr><tr><td><code>%instanceddungeons_time_remaining%</code></td><td>Remaining time in <code>HH:MM:SS</code>.</td></tr><tr><td><code>%instanceddungeons_time_remaining_seconds%</code></td><td>Remaining time in seconds.</td></tr><tr><td><code>%instanceddungeons_lives%</code></td><td>Remaining lives (player or team scope), <code>Unlimited</code>, or empty outside a run.</td></tr><tr><td><code>%instanceddungeons_lives_max%</code></td><td>Configured max lives, <code>Unlimited</code>, or empty outside a run.</td></tr><tr><td><code>%instanceddungeons_alive_players%</code></td><td>Alive players in the current instance.</td></tr><tr><td><code>%instanceddungeons_dead_players%</code></td><td>Dead players in the current instance.</td></tr><tr><td><code>%instanceddungeons_player_deaths%</code></td><td>This player's death count in the current instance.</td></tr><tr><td><code>%instanceddungeons_boss_defeated%</code></td><td><code>true</code> or <code>false</code>.</td></tr><tr><td><code>%instanceddungeons_stage%</code></td><td>Active stage ID, or empty.</td></tr><tr><td><code>%instanceddungeons_stage_number%</code></td><td>1-based index of the active stage (<code>0</code> if none).</td></tr><tr><td><code>%instanceddungeons_stages_total%</code></td><td>Total configured stages in the current dungeon.</td></tr><tr><td><code>%instanceddungeons_stage_missions_completed%</code></td><td>Completed or skipped missions in the active stage.</td></tr><tr><td><code>%instanceddungeons_stage_missions_total%</code></td><td>Total missions in the active stage.</td></tr><tr><td><code>%instanceddungeons_checkpoint%</code></td><td>Active checkpoint ID, or empty.</td></tr><tr><td><code>%instanceddungeons_tower_floor%</code></td><td>Current 1-based floor in a tower chain (<code>0</code> if not in a tower).</td></tr><tr><td><code>%instanceddungeons_tower_total%</code></td><td>Total floors in the current tower chain (<code>0</code> if not in a tower).</td></tr></tbody></table></div>
+<h2 id="party"><a class="heading-anchor" href="#party" aria-label="Link to section">Party</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Placeholder</th><th>Output</th></tr></thead><tbody><tr><td><code>%instanceddungeons_in_party%</code></td><td><code>true</code> or <code>false</code>.</td></tr><tr><td><code>%instanceddungeons_is_party_leader%</code></td><td><code>true</code> or <code>false</code>.</td></tr><tr><td><code>%instanceddungeons_party_leader%</code></td><td>Party leader name, or empty.</td></tr><tr><td><code>%instanceddungeons_party_dungeon%</code></td><td>Dungeon ID the party is opened for.</td></tr><tr><td><code>%instanceddungeons_party_size%</code></td><td>Current number of party members.</td></tr><tr><td><code>%instanceddungeons_party_max%</code></td><td>Maximum party size for the party's dungeon.</td></tr></tbody></table></div>
+<h2 id="cooldowns"><a class="heading-anchor" href="#cooldowns" aria-label="Link to section">Cooldowns</a></h2>
+<p>Cooldown placeholders also work for <strong>offline players</strong>. Dungeon-specific placeholders return the effective remaining time (taking any active global cooldown into account).</p>
+<div class="table-wrap"><table><thead><tr><th>Placeholder</th><th>Output</th></tr></thead><tbody><tr><td><code>%instanceddungeons_cooldown_global%</code></td><td>Remaining global cooldown in <code>HH:MM:SS</code>.</td></tr><tr><td><code>%instanceddungeons_cooldown_global_seconds%</code></td><td>Remaining global cooldown in seconds.</td></tr><tr><td><code>%instanceddungeons_on_cooldown_global%</code></td><td><code>true</code> or <code>false</code>.</td></tr><tr><td><code>%instanceddungeons_cooldown_&lt;dungeon_id&gt;%</code></td><td>Effective remaining cooldown for <code>&lt;dungeon_id&gt;</code> in <code>HH:MM:SS</code>.</td></tr><tr><td><code>%instanceddungeons_cooldown_&lt;dungeon_id&gt;_seconds%</code></td><td>Effective remaining cooldown for <code>&lt;dungeon_id&gt;</code> in seconds.</td></tr><tr><td><code>%instanceddungeons_on_cooldown_&lt;dungeon_id&gt;%</code></td><td><code>true</code> or <code>false</code>.</td></tr></tbody></table></div>
+<h2 id="server-and-dungeon-status"><a class="heading-anchor" href="#server-and-dungeon-status" aria-label="Link to section">Server and Dungeon Status</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Placeholder</th><th>Output</th></tr></thead><tbody><tr><td><code>%instanceddungeons_active_instances%</code></td><td>Total active instances across the server.</td></tr><tr><td><code>%instanceddungeons_max_instances%</code></td><td>Configured global instance limit (<code>0</code> = unlimited).</td></tr><tr><td><code>%instanceddungeons_players_total%</code></td><td>Total active players across all instances.</td></tr><tr><td><code>%instanceddungeons_instances_&lt;dungeon_id&gt;%</code></td><td>Active instances for <code>&lt;dungeon_id&gt;</code>.</td></tr><tr><td><code>%instanceddungeons_max_instances_&lt;dungeon_id&gt;%</code></td><td>Configured max instances for <code>&lt;dungeon_id&gt;</code>.</td></tr><tr><td><code>%instanceddungeons_players_&lt;dungeon_id&gt;%</code></td><td>Active players currently inside <code>&lt;dungeon_id&gt;</code>.</td></tr><tr><td><code>%instanceddungeons_can_enter_&lt;dungeon_id&gt;%</code></td><td><code>true</code> when instance limits allow entry and the player is not blocked by cooldown (respects <code>instanceddungeons.bypass.cooldown</code> for online players).</td></tr><tr><td><code>%instanceddungeons_min_players_&lt;dungeon_id&gt;%</code></td><td>Minimum players configured for <code>&lt;dungeon_id&gt;</code>.</td></tr><tr><td><code>%instanceddungeons_max_players_&lt;dungeon_id&gt;%</code></td><td>Maximum players configured for <code>&lt;dungeon_id&gt;</code>.</td></tr><tr><td><code>%instanceddungeons_cost_money_&lt;dungeon_id&gt;%</code></td><td>Vault money entry cost (<code>0</code> if none).</td></tr><tr><td><code>%instanceddungeons_time_limit_&lt;dungeon_id&gt;%</code></td><td>Configured time limit in <code>HH:MM:SS</code>.</td></tr><tr><td><code>%instanceddungeons_time_limit_&lt;dungeon_id&gt;_seconds%</code></td><td>Configured time limit in seconds.</td></tr></tbody></table></div>
+      </article>
+      <nav class="page-nav" aria-label="Page navigation">
+        <a class="page-nav-card prev" href="../event-commands/index.html"><span class="page-nav-label">Previous</span><span class="page-nav-title">&larr; Event Commands</span></a>
+        <a class="page-nav-card next" href="../item-ids/potions-and-arrows/index.html"><span class="page-nav-label">Next</span><span class="page-nav-title">Potions and Arrows &rarr;</span></a>
+      </nav>
+    </main>
+
+    <aside class="sidebar-right" aria-label="Table of contents">
+      <div class="toc-title">On this page</div><ul class="toc-list"><li class="toc-item"><a href="#active-run">Active Run</a></li><li class="toc-item"><a href="#party">Party</a></li><li class="toc-item"><a href="#cooldowns">Cooldowns</a></li><li class="toc-item"><a href="#server-and-dungeon-status">Server and Dungeon Status</a></li></ul>
+    </aside>
+  </div>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Search documentation">
+    <div class="search-modal">
+      <div class="search-input-wrap">
+        <span class="search-edition-pill">PRO</span>
+        <input type="search" class="search-input" id="search-input" placeholder="Search Pro documentation..." autocomplete="off">
+        <span class="search-kbd">ESC</span>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../assets/search-index.js?v=3"></script>
+  <script src="../../assets/app.js?v=3"></script>
+</body>
+</html>

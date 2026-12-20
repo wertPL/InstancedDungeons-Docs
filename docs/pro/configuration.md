@@ -126,6 +126,8 @@ The default durations are zero, so existing dungeons gain no restrictions after 
 
 Cooldowns belong to player UUIDs and survive relogging, reloads and server restarts in `plugins/InstancedDungeons/data/player-cooldowns.dat`. Back up that file when moving the server. A global cooldown also applies when the target dungeon has zero configured durations. When both an existing dungeon-specific and global deadline apply, entry stays blocked until both expire.
 
+Administrators can inspect, set, replace, or clear cooldowns for online or offline players (and from the console) using `/dungeon cooldown check`, `/dungeon cooldown set`, and `/dungeon cooldown clear`. Players with `instanceddungeons.bypass.cooldown` (default: `op`) bypass active cooldowns and receive only the configurable `player-cooldown-bypassed` message in chat.
+
 ### Towers and Replacement
 
 Every tower floor may grant its own cooldown using its own config and trigger. Successfully clearing a non-final floor counts as that floor's success for `END` and `WIN`. Automatic transfer to the next floor bypasses entry checks, including global cooldowns.

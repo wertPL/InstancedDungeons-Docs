@@ -11,6 +11,7 @@
 | `instanceddungeons.spectate` | true | Allows spectator commands. |
 | `instanceddungeons.bypass.limit` | op | Bypasses instance limits. |
 | `instanceddungeons.bypass.cost` | op | Bypasses dungeon entry costs. |
+| `instanceddungeons.bypass.cooldown` | op | Bypasses active player cooldowns (notifies only the bypassing player in chat). |
 
 Both global and dungeon-specific permissions must allow the action.
 

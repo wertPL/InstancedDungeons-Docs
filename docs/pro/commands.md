@@ -45,6 +45,9 @@ Template worlds created by the plugin can also be managed from the admin dashboa
 | `/dungeon validate all` | Validates every dungeon. |
 | `/dungeon delete <id>` | Deletes a dungeon after confirmation. |
 | `/dungeon instances` | Shows active parties and instances. |
+| `/dungeon cooldown check <player>` | Shows active global and per-dungeon cooldowns for an online or offline player in `HH:MM:SS` format. |
+| `/dungeon cooldown set <player> <global\|dungeon> <seconds> [true\|false]` | Sets or replaces a cooldown (use `0` to clear). Global defaults to blocking joining (`true`); dungeon targets inherit `block-joining` from that dungeon's config unless overridden. |
+| `/dungeon cooldown clear <player> <global\|dungeon\|all>` | Clears the global cooldown, one dungeon cooldown, or all cooldowns for an online or offline player. |
 | `/dungeon status` | Shows detected integration and economy status. |
 
 ## Objective Commands
