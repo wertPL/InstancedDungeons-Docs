@@ -126,10 +126,11 @@
 <div class="code-block"><div class="code-header"><span class="code-lang">YAML</span><button type="button" class="copy-btn" aria-label="Copy code">Copy</button></div><pre><code><span class="tok-key">loot-table</span><span class="tok-punct">:</span>
   - <span class="tok-key">type</span><span class="tok-punct">:</span> MISSION
     <span class="tok-key">item</span><span class="tok-punct">:</span> KEY
-    <span class="tok-key">stage</span><span class="tok-punct">:</span> <span class="tok-num">1</span>
+    <span class="tok-key">stage</span><span class="tok-punct">:</span> <span class="tok-str">&quot;entrance_gate&quot;</span>
     <span class="tok-key">quantity</span><span class="tok-punct">:</span> <span class="tok-num">1</span>
     <span class="tok-key">lore</span><span class="tok-punct">:</span>
       - <span class="tok-str">&quot;&amp;7A key used to unlock a dungeon stage.&quot;</span></code></pre></div>
+<p>Set <code>stage</code> to the target stage's <code>stage-id</code> (<code>entrance_gate</code> here), not its <code>stage-order</code>.</p>
 <h2 id="example-5-event-command-reward-broadcast"><a class="heading-anchor" href="#example-5-event-command-reward-broadcast" aria-label="Link to section">Example 5: Event Command Reward Broadcast</a></h2>
 <p>Use this when you want automation after completion.</p>
 <div class="code-block"><div class="code-header"><span class="code-lang">YAML</span><button type="button" class="copy-btn" aria-label="Copy code">Copy</button></div><pre><code><span class="tok-key">commands</span><span class="tok-punct">:</span>

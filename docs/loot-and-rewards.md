@@ -43,13 +43,13 @@ Mission keys use the `MISSION` type and are guaranteed supply entries.
 loot-table:
   - type: MISSION
     item: KEY
-    stage: 1
+    stage: "entrance_gate"
     quantity: 1
     lore:
       - "&7A key used to unlock a dungeon stage."
 ```
 
-Mission keys are bound to the instance where they dropped and are removed when the player leaves that instance.
+Set `stage` to the target stage's `stage-id` (not `stage-order`). Mission keys are bound to the instance where they dropped and are removed when the player leaves that instance.
 
 ## Boss Rewards
 

@@ -65,6 +65,7 @@ Check:
 - The gate was saved with `/dungeon gate save`.
 - Active missions are complete.
 - Later stages do not progress until earlier gates open.
+- For `REQUIRED_KEY` missions, each `MISSION KEY` entry in the loot chest config sets `stage` to the stage's exact `stage-id` (not `stage-order`).
 
 ## Loot Chests Are Empty
 

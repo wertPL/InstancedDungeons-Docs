@@ -537,13 +537,13 @@ Mission key loot entry:
 ```yaml
 # - type: MISSION
 #   item: KEY
-#   stage: 1
+#   stage: "stage_1"
 #   quantity: 1
 #   lore:
 #     - "&7A key used to unlock a dungeon stage."
 ```
 
-`MISSION KEY` entries are guaranteed key supply entries, not random loot rolls. They ignore `chance` and do not count toward `min-items-per-drop` or `max-items-per-drop`.
+Set `stage` to the target stage's `stage-id` (from its stage file), not `stage-order`. `MISSION KEY` entries are guaranteed key supply entries, not random loot rolls. They ignore `chance` and do not count toward `min-items-per-drop` or `max-items-per-drop`.
 
 `quantity` means how many keys this loot chest definition should provide per dungeon instance. When an instance starts, the plugin chooses random physical loot chests of that loot chest ID and assigns the keys to those chests. If chunks are not loaded yet, the assignment is refreshed shortly after start and can fall back to the opened chest of the matching loot chest ID. If `quantity` is higher than the number of physical chests of that ID, selected chests can contain more than one key.
 
@@ -976,7 +976,7 @@ Mission GUI:
 - Player-facing mission names come from `messages.yml` under `mission-names`. Config files and commands still use internal mission IDs such as `REQUIRED_KEY`.
 - Each mission can define custom GUI icon lore with a `lore:` list in the stage file.
 - Mission lore placeholders: `%mission%`, `%current%`, `%required%`, `%money%`, `%items%`.
-- For `REQUIRED_KEY`, configure how many keys must be found in each loot chest type with `MISSION KEY` entries in the related loot chest configs.
+- For `REQUIRED_KEY`, configure how many keys must be found in each loot chest type with `MISSION KEY` entries in the related loot chest configs, setting `stage` to the stage's `stage-id`.
 
 Example mission lore:
 

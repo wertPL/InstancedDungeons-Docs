@@ -117,11 +117,13 @@ Add a mission key to a loot chest:
 loot-table:
   - type: MISSION
     item: KEY
-    stage: 1
+    stage: "entrance_gate"
     quantity: 1
     lore:
       - "&7A key used to unlock a dungeon stage."
 ```
+
+Set `stage` to the target stage's `stage-id` (`entrance_gate` here), not its `stage-order`.
 
 ## Example 5: Event Command Reward Broadcast
 
